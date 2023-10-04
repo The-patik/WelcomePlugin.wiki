@@ -1,3 +1,3 @@
-Welcome to the WelcomePlugin wiki!
+# WelcomePlugin Wiki!
 
-* **Placeholders**
+* **[Placeholders](https://github.com/The-patik/WelcomePlugin/wiki/Placeholders)**
