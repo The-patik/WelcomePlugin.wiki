@@ -5,8 +5,7 @@
 > * **welcomeplugin.help** - allows usage of command
 >
 > ### Info
-> In the future, it will show exact help for players permission group and will be split into more pages   
->     
+> In the future, it will show exact help for players permission group and will be split into more pages.      
 
 ## /welcome playedtime
 > ### Permissions
@@ -14,8 +13,7 @@
 >
 > ### Info
 > This command shows players played time on server. This information is stored in SQLite or MySQL database and for now
- it is updated once per second. In future there will be option to change it due to server overloading.
->    
+ it is updated once per second. In future there will be option to change it due to server overloading.    
 
 ## /welcome playerjoins <playerName>
 > ### Usage
@@ -28,8 +26,7 @@
 > 
 > ### Info
 > This command shows count of player joins. In 1.0.1 the permissions will be split like is written above.
- For now only works the first permission.
->    
+ For now only works the first permission.      
 
 ## /welcome reloadconfig
 > ### Permissions
@@ -37,8 +34,7 @@
 > 
 > ### Info
 > **This command is for admins.**
-> It allows to reload config without server restart.
->      
+> It allows to reload config without server restart.      
 
 ## /welcome sentmessages
 > ### Permissions
@@ -46,8 +42,7 @@
 > 
 > ### Info
 > This command shows count of player sent messages. In the future, there will be option to show
- sent messages of other players. For now, it only works for executing player.
->     
+ sent messages of other players. For now, it only works for executing player.     
 
 ## /welcome showcreditsto <toWho>
 > ### Usage
@@ -64,8 +59,7 @@
  Now you can choose between **newcomers** - this will show credits only to players who firstly joins the server,
  **everyone** - will show credits to everybody who connects the server and **nobody** - to show credits to nobody.
 > 
-> **nobody** will be removed in 1.0.1 because there is a new option to turn off showing credits.
->      
+> **nobody** will be removed in 1.0.1 because there is a new option to turn off showing credits.      
 
 ## /welcome update
 > ### Permissions
@@ -73,8 +67,7 @@
 > 
 > ### Info
 > **This command is for admins.**
-> This command check for updates.
->     
+> This command check for updates.      
 
 ## /welcome version
 > ### Permissions
