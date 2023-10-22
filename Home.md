@@ -19,6 +19,7 @@
 
 > ### Planned:
 > * Adding more placeholders for played time - showing only days, or hours, or minutes
+> * Adding option to change update time of player played time in database
 > * Change server MOTD
 > * Adding custom join message for every player
 > * Adding MySQL support
