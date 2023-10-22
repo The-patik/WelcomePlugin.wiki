@@ -25,8 +25,7 @@
 > * **welcomeplugin.playerjoins.others** - In 1.0.1 - allows showing joins of other players
 > 
 > ### Info
-> This command shows count of player joins. In 1.0.1 the permissions will be split like is written above.
- For now only works the first permission.      
+> This command shows count of player joins. In 1.0.1 the permissions are split like is written above.
 
 ## /welcome reloadconfig
 > ### Permissions
