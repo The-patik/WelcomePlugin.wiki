@@ -34,6 +34,7 @@
 > 
 > ### Info
 > **This command is for admins.**
+> 
 > It allows to reload config without server restart.      
 
 ## /welcome sentmessages
@@ -55,6 +56,7 @@
 >
 > ### Info
 > **This command is for admins.** 
+> 
 > This command allows to change option show-credits in config without need of restarting or editing it.
  Now you can choose between **newcomers** - this will show credits only to players who firstly joins the server,
  **everyone** - will show credits to everybody who connects the server and **nobody** - to show credits to nobody.
@@ -67,6 +69,7 @@
 > 
 > ### Info
 > **This command is for admins.**
+> 
 > This command check for updates.      
 
 ## /welcome version
@@ -75,4 +78,5 @@
 > 
 > ### Info
 > **This command is for admins.**
+> 
 > This command shows the plugin version.
